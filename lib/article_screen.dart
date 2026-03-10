@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:home_widget_practice2/home_screen.dart';
 
 import 'news_data.dart';
 
@@ -28,6 +29,8 @@ class _ArticleScreenState extends State<ArticleScreen> {
           ScaffoldMessenger.of(context).showSnackBar(
             const SnackBar(content: Text('Updating home screen widget...')),
           );
+          // New: call updateHeadline
+          updateHeadline(widget.article);
         },
         label: const Text('Update Homescreen'),
       ),
